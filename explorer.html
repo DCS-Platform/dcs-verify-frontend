@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  :root{--bg:#0a0a0f;--surface:#13131a;--surface-2:#181820;--border:#1f1f29;--border-2:#2a2a36;--text:#e8e8ec;--dim:#9c9ca8;--dimmer:#6a6a78;--accent:#1e7eff;--accent-2:#4aa3ff;--green:#34d399;--purple:#a78bfa;--radius:14px;--mono:"JetBrains Mono",monospace;--sans:"Inter",-apple-system,system-ui,sans-serif}
+  :root{--bg:#0a0a0f;--surface:#13131a;--surface-2:#181820;--border:#1f1f29;--border-2:#2a2a36;--text:#e8e8ec;--dim:#9c9ca8;--dimmer:#6a6a78;--accent:#ffffff;--accent-2:#d4d4d8;--green:#34d399;--purple:#a78bfa;--radius:14px;--mono:"JetBrains Mono",monospace;--sans:"Inter",-apple-system,system-ui,sans-serif}
   *{box-sizing:border-box;margin:0;padding:0}
   body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.55}
   .wrap{max-width:1480px;margin:0 auto;padding:0 24px}
@@ -44,7 +44,7 @@
   .seg-label{font-family:var(--mono);font-size:10px;letter-spacing:.14em;color:var(--dimmer);text-transform:uppercase;margin:26px 0 8px}
   .stats.primary{margin:0 0 6px}
   .stat .n{font-variant-numeric:tabular-nums}
-  .stat.hero-stat{background:linear-gradient(135deg,rgba(30,126,255,.12),rgba(167,139,250,.06));border-color:rgba(30,126,255,.35)}
+  .stat.hero-stat{background:linear-gradient(135deg,rgba(255,255,255,.12),rgba(167,139,250,.06));border-color:rgba(255,255,255,.35)}
   .hero-stat .n{background:linear-gradient(120deg,var(--accent-2),var(--purple));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
   .stats.secondary{margin-top:0}
   .stats.secondary .stat{background:transparent;border-style:dashed}
@@ -61,7 +61,7 @@
   .rrow a{font-family:var(--mono);font-size:11px;color:var(--accent-2)}
   @media(max-width:680px){.stats{grid-template-columns:1fr 1fr}.navlinks{display:none}.rrow{grid-template-columns:1fr 1fr}}
 </style>
-<script src="nav.js" defer></script>
+<script src="nav.js?v=20261215" defer></script>
 </head>
 <body>
 <div id="dcs-nav"></div>
@@ -124,7 +124,7 @@
 .dcs-help .sub{font-family:var(--mono,monospace);font-size:12.5px;color:#9c9ca8;margin:0 0 20px;line-height:1.6}
 .dcs-help .ht{display:grid;gap:12px;margin-bottom:6px}
 .dcs-help .htc{background:#13131a;border:1px solid #1f1f29;border-radius:12px;padding:16px 18px}
-.dcs-help .htc .lab{font-family:var(--mono,monospace);font-size:11px;letter-spacing:.03em;color:#4aa3ff;text-transform:uppercase;margin-bottom:8px}
+.dcs-help .htc .lab{font-family:var(--mono,monospace);font-size:11px;letter-spacing:.03em;color:#d4d4d8;text-transform:uppercase;margin-bottom:8px}
 .dcs-help .htc code{font-family:var(--mono,monospace);font-size:12px;color:#e8e8ec;background:#0a0a0f;border:1px solid #1f1f29;border-radius:6px;padding:3px 8px;word-break:break-all;display:inline-block;max-width:100%}
 .dcs-help .htc p{font-family:var(--sans,Inter,sans-serif);font-size:13.5px;color:#c7c7d1;line-height:1.6;margin:10px 0 0}
 .dcs-help .htc p b{color:#e8e8ec}
@@ -195,7 +195,7 @@
   // never as fabricated counts. Early network: small real numbers are the point.
   const API = "https://api.dcslabs.ai/v1";
   const $ = (id) => document.getElementById(id);
-  const GRADS = ["linear-gradient(135deg,var(--accent),var(--purple))","linear-gradient(135deg,#34d399,#1e7eff)",
+  const GRADS = ["linear-gradient(135deg,var(--accent),var(--purple))","linear-gradient(135deg,#34d399,#ffffff)",
                  "linear-gradient(135deg,#fbbf24,#f87171)","linear-gradient(135deg,#a78bfa,#34d399)"];
   const NAMES = { dcslabs:["DCS Labs","did:web:dcslabs.ai"], dcsai:["DCS AI","did:web:dcs.ai"],
                   dcsrank:["DCS Rank","did:web:rank.dcslabs.ai"], dcssports:["DCS Sports","did:web:sports.dcslabs.ai"] };

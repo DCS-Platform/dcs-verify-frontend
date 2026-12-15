@@ -8,8 +8,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css" />
-<script src="nav.js" defer></script>
+<link rel="stylesheet" href="styles.css?v=20261215" />
+<script src="nav.js?v=20261215" defer></script>
 </head>
 <body>
 <div class="glow g1"></div><div class="glow g2"></div>
@@ -24,7 +24,7 @@
     <h1 class="hero-title reveal" id="bvTitle" style="font-size:clamp(30px,5vw,52px)">Checking <span class="em">this build</span>…</h1>
     <p class="lede reveal" id="bvLede">Checking the signed receipt for this build…</p>
     <div class="verify-mock reveal" id="bvCard" style="max-width:680px">
-      <div class="bar"><span class="d" style="background:#ff6b6b"></span><span class="d" style="background:#f0b341"></span><span class="d" style="background:#1e7eff"></span><span style="margin-left:8px" id="bvBarUrl">verify.dcsai.ai</span></div>
+      <div class="bar"><span class="d" style="background:#ff6b6b"></span><span class="d" style="background:#f0b341"></span><span class="d" style="background:#ffffff"></span><span style="margin-left:8px" id="bvBarUrl">verify.dcsai.ai</span></div>
       <div class="body" id="bvBody">
         <div class="statusline"><span class="dot" style="background:#f0b341"></span> Loading…</div>
       </div>
@@ -47,7 +47,7 @@
 
     <!-- live-feel verify mock -->
     <div class="verify-mock reveal" style="animation-delay:.3s">
-      <div class="bar"><span class="d" style="background:#ff6b6b"></span><span class="d" style="background:#f0b341"></span><span class="d" style="background:#1e7eff"></span><span style="margin-left:8px">dcslabs.ai/verify/sha256:9f3c…</span></div>
+      <div class="bar"><span class="d" style="background:#ff6b6b"></span><span class="d" style="background:#f0b341"></span><span class="d" style="background:#ffffff"></span><span style="margin-left:8px">dcslabs.ai/verify/sha256:9f3c…</span></div>
       <div class="body">
         <div class="statusline"><span class="dot"></span> Valid · signed by DCS Labs</div>
         <div class="vrow"><span class="lbl">CID</span><span class="val">sha256:9f3c1b2a…ddee</span></div>
@@ -151,7 +151,7 @@
 <footer>
   <div class="wrap">
     <div>
-      <a class="brand" href="index.html" style="margin-bottom:14px"><img src="/brand/dcs-mark-48.svg" alt="DCS Labs" style="height:36px;width:36px;vertical-align:middle;margin-right:8px;display:inline-block;"> DCS Labs</a>
+      <a class="brand" href="index.html" style="margin-bottom:14px"><img src="/brand/dcs-mark-48.svg" alt="DCS AI" style="height:36px;width:36px;vertical-align:middle;margin-right:8px;display:inline-block;"> DCS AI</a>
       <p class="foot-legal">DCS Verify, a product of DCS AI Technologies L.L.C. Built on the R-Series cryptographic standard. Verify against the chain, not against us.</p>
     </div>
     <div class="cols">
@@ -318,7 +318,7 @@
     // plain target=_blank link always opens — no popup-blocked Blob, no reliance
     // on the slim receipts embedded in the verify payload. The printed CID stays
     // the trust root: the gateway serves the exact bytes whose sha256 IS this CID.
-    var hc = hash ? '<a href="'+IPFS_GW+'/ipfs/'+encodeURIComponent(hash)+'" target="_blank" rel="noopener" title="Open the raw signed receipt JSON" style="color:#4aa3ff;text-decoration:none;word-break:break-all;cursor:pointer">'+esc(hash)+'</a>' : '—';
+    var hc = hash ? '<a href="'+IPFS_GW+'/ipfs/'+encodeURIComponent(hash)+'" target="_blank" rel="noopener" title="Open the raw signed receipt JSON" style="color:#d4d4d8;text-decoration:none;word-break:break-all;cursor:pointer">'+esc(hash)+'</a>' : '—';
     var bt='1px solid #1f1f29';
     return '<tr>'
       +'<td style="color:#6a6a78;padding:7px 10px;border-top:'+bt+';font-variant-numeric:tabular-nums">'+(i+1)+'</td>'

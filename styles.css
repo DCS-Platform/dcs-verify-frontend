@@ -3,7 +3,7 @@
 
 :root{
   /* EXACT dcslabs.ai brand tokens (from real index.html CSS) */
-  --ink:#0a0a0f;           /* --bg */
+  --ink:#0A0B0D;           /* --bg */
   --ink-2:#13131a;         /* --surface */
   --ink-3:#181820;         /* --surface-2 */
   --ink-4:#1a1a23;         /* --surface-3 */
@@ -12,10 +12,10 @@
   --fg:#e8e8ec;            /* --text */
   --muted:#9c9ca8;         /* --dim */
   --dim:#6a6a78;           /* --dimmer */
-  --blue:#1e7eff;          /* --accent */
-  --blue-2:#4aa3ff;        /* --accent-2 (links, lighter) */
-  --blue-deep:#1565d8;
-  --blue-link-hover:#7ebdff;
+  --blue:#ffffff;          /* --accent */
+  --blue-2:#d4d4d8;        /* --accent-2 (links, lighter) */
+  --blue-deep:#26272b;
+  --blue-link-hover:#ffffff;
   --green:#34d399;         /* --green (live status) */
   --green-2:#34d399;
   --purple:#a78bfa;        /* tertiary accent (testnet/in-progress) */

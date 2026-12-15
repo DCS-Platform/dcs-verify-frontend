@@ -23,18 +23,18 @@
     + '.dcsnav .b .mk{width:34px;height:34px;object-fit:contain;display:block}'
     + '.dcsnav .b .bt{display:inline-block;line-height:1.02;font-family:"Inter",system-ui,sans-serif}'
     + '.dcsnav .b .bt b{display:block;font-size:16px;font-weight:800;color:#e8e8ec;letter-spacing:-.01em}'
-    + '.dcsnav .b .bt small{display:block;font-size:8px;font-weight:800;letter-spacing:.26em;color:#4aa3ff;margin-top:1px}'
+    + '.dcsnav .b .bt small{display:block;font-size:8px;font-weight:800;letter-spacing:.26em;color:#d4d4d8;margin-top:1px}'
     + '.dcsnav .lk{display:flex;align-items:center;gap:22px;flex:1;justify-content:flex-end}'
     + '.dcsnav a.l{font:500 14px/1 "Inter",system-ui,sans-serif;color:#9c9ca8;text-decoration:none;white-space:nowrap}'
     + '.dcsnav a.l:hover{color:#e8e8ec}'
-    + '.dcsnav a.l.on{color:#4aa3ff}'
-    + '.dcsnav a.cta{font:600 13.5px/1 "Inter",system-ui,sans-serif;color:#fff;background:#1e7eff;padding:9px 15px;border-radius:9px;text-decoration:none;white-space:nowrap}'
-    + '.dcsnav a.cta:hover{background:#1565d8}'
+    + '.dcsnav a.l.on{color:#d4d4d8}'
+    + '.dcsnav a.cta{font:600 13.5px/1 "Inter",system-ui,sans-serif;color:#0A0B0D;background:#ffffff;padding:9px 15px;border-radius:9px;text-decoration:none;white-space:nowrap}'
+    + '.dcsnav a.cta:hover{background:#e4e4e7}'
     + '@media(max-width:860px){.dcsnav .lk a.l{display:none}}'
     + '</style>';
 
   var html = '<nav class="dcsnav"><div class="in">'
-    + '<a class="b" href="https://dcslabs.ai/"><img class="mk" src="/brand/dcs-mark-48.svg" alt="DCS Labs Verify"><span class="bt"><b>DCS&nbsp;Labs</b><small>VERIFY</small></span></a>'
+    + '<a class="b" href="https://dcsai.ai/"><img class="mk" src="/brand/dcs-mark-48.svg" alt="DCS AI Verify"><span class="bt"><b>DCS&nbsp;AI</b><small>VERIFY</small></span></a>'
     + '<div class="lk">'
     + links.map(function(x){ return '<a class="l' + (x.href === here ? ' on' : '') + '" href="' + x.href + '">' + x.label + '</a>'; }).join('')
     + '<a class="cta" href="' + cta.href + '">' + cta.label + '</a>'
