@@ -54,19 +54,19 @@
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <meta name="theme-color" content="#0a0a0f">
 <!-- BEGIN R4-2 SEO (managed; regenerate via meta-build.py) -->
-<meta name="description" content="Developer documentation for DCS Verify — issue and verify Ed25519-signed credential receipts on the open R+2 standard.">
+<meta name="description" content="Developer documentation for DCS Verify — issue and verify Ed25519-signed credential receipts on R+2, part of the R-Series specification.">
 <link rel="canonical" href="/docs.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DCS Verify">
 <meta property="og:title" content="Docs — DCS Verify">
-<meta property="og:description" content="Developer documentation for DCS Verify — issue and verify Ed25519-signed credential receipts on the open R+2 standard.">
+<meta property="og:description" content="Developer documentation for DCS Verify — issue and verify Ed25519-signed credential receipts on R+2, part of the R-Series specification.">
 <meta property="og:url" content="https://verify.dcslabs.ai/docs.html">
 <meta property="og:image" content="https://verify.dcslabs.ai/icon-512.png">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@DCSAILabs">
 <meta name="twitter:title" content="Docs — DCS Verify">
-<meta name="twitter:description" content="Developer documentation for DCS Verify — issue and verify Ed25519-signed credential receipts on the open R+2 standard.">
+<meta name="twitter:description" content="Developer documentation for DCS Verify — issue and verify Ed25519-signed credential receipts on R+2, part of the R-Series specification.">
 <meta name="twitter:image" content="https://verify.dcslabs.ai/icon-512.png">
 <!-- END R4-2 SEO -->
 <style id="a11y-deep">.skip-link{position:absolute;left:-9999px;top:0;z-index:1000;background:#ffffff;color:#0A0B0D;padding:10px 16px;border-radius:0 0 8px 0;font:600 14px system-ui,sans-serif;text-decoration:none}.skip-link:focus{left:0}:focus-visible{outline:2px solid #d4d4d8;outline-offset:2px;border-radius:3px}</style>
@@ -199,7 +199,7 @@ curl -s -X POST https://api.dcslabs.ai/v1/credentials/issue \
       <li>Confirm the key belongs to the issuer at <a href="https://dcslabs.ai/.well-known/did.json" style="color:var(--accent-2)">dcslabs.ai/.well-known/did.json</a>.</li>
       <li>Confirm the anchor on <a href="https://basescan.org" style="color:var(--accent-2)" rel="noopener">basescan.org</a> — the transaction's input data is the CID.</li>
     </ol>
-    <div class="note">The MIT reference verifier implements all of this: <a href="https://github.com/DCS-LabsAI/r2-standard" style="color:var(--accent-2)" rel="noopener">github.com/DCS-LabsAI/r2-standard</a>. Steps 1–5 work even if every DCS server is offline — that is the design.</div>
+    <div class="note">The public verifier implements all of this: <a href="https://dcslabs.ai/r-series/verify" style="color:var(--accent-2)" rel="noopener">dcslabs.ai/r-series/verify</a>. Steps 1–5 work even if every DCS server is offline — that is the design.</div>
 
     <h3>Verifying other formats</h3>
     <p>W3C Verifiable Credentials (eddsa-jcs-2022) and Open Badges 3.0 verify through <code style="font-family:var(--mono);font-size:12px">POST /v1/verify/universal</code> — keys resolved via did:key or did:web. Unsupported formats get an honest "not yet verifiable", never a fake valid.</p>
@@ -280,7 +280,7 @@ POST /v1/credentials/{cid}/reactivate   # clears suspension only</pre>
   <div class="card" id="info">
     <h2>Info &amp; links</h2>
     <ul>
-      <li><b>The standard:</b> R+2 is open and MIT-licensed — spec, conformance vectors, and reference verifier at <a href="https://github.com/DCS-LabsAI/r2-standard" style="color:var(--accent-2)" rel="noopener">github.com/DCS-LabsAI/r2-standard</a>.</li>
+      <li><b>The standard:</b> R+2 is part of R-Series, a proprietary specification, available under licence from DCS. The public verifier is at <a href="https://dcslabs.ai/r-series/verify" style="color:var(--accent-2)" rel="noopener">dcslabs.ai/r-series/verify</a>.</li>
       <li><b>Issuer identity:</b> the DCS signing key is publicly bound to the domain at <a href="https://dcslabs.ai/.well-known/did.json" style="color:var(--accent-2)">dcslabs.ai/.well-known/did.json</a> (did:web).</li>
       <li><b>Trust scores:</b> open formula — reliability 30 · longevity 20 · volume 20 · audit 20 · federation 10. Every registry response includes the inputs so you can recompute the number yourself. No pay-to-rank.</li>
       <li><b>Honesty rules:</b> network counts are real or shown as absent; advisory signals (portal risk, AI, fraud) are never blended into the cryptographic verdict; unsupported formats are refused, never faked.</li>
@@ -296,8 +296,7 @@ POST /v1/credentials/{cid}/reactivate   # clears suspension only</pre>
     <p>Every claim in these docs resolves to something you can run, curl, or read — a public repo, a live endpoint, an on-chain transaction. If a claim doesn't check out, tell us and we'll fix it or remove it. That's the deal.</p>
     <div class="cta-row">
       <a class="dl" href="verify.html">Verify a receipt &rarr;</a>
-      <a class="dl ghost" href="https://github.com/DCS-LabsAI/r2-standard" target="_blank" rel="noopener">Clone the standard (GitHub)</a>
-      <a class="dl ghost" href="https://github.com/DCS-LabsAI/r2-standard/actions" target="_blank" rel="noopener">Run the conformance vectors</a>
+      <a class="dl ghost" href="https://dcslabs.ai/r-series/verify" target="_blank" rel="noopener">Open the public verifier</a>
       <a class="dl ghost" href="status.html">Live service status</a>
     </div>
   </div>
